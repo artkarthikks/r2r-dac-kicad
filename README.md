@@ -11,4 +11,4 @@ KiCad 10 hardware files, Gerber/drill outputs, ERC/DRC reports, schematic/PCB PD
 ## Verification & Pre-Fab Checks
 - Confirm `Q1` (`IRF9540N`) pinout, polarity, and gate drive match the intended switching path.
 - Confirm `U1` (`LM358`) and `U2` (`L7805`) power rails and `PWR_FLAG` placement pass ERC/DRC with no unintended shorts.
-- Add `bom.csv` if ordering assembled boards.
+- Add `BOM.csv` if ordering assembled boards.
