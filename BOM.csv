@@ -1,0 +1,10 @@
+Designator,Qty,Value,Notes
+R1-R9,9,20k,Ladder / divider resistors (verify against schematic)
+R10-R16,7,10k,Ladder resistors (verify against schematic)
+C1,1,330nF,Regulator input/decoupling
+C2-C3,2,100nF,Decoupling capacitors
+U1,1,LM358,Dual op-amp buffer (socketed in render)
+U2,1,L7805,5V linear regulator
+Q1,1,IRF9540N,Verify pinout/orientation before fab
+J1,1,Conn_01x08_Pin,D7-D0 header
+J2-J4,3,Conn_01x02_Pin,Power/test/output headers
